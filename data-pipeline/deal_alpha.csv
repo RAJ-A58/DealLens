@@ -1,0 +1,5 @@
+deal_id,acquirer_name,acquirer_ticker,target_name,sector,sector_etf,announcement_date,equity_purchase_price_m,target_debt_m,target_cash_m,deal_ev_m,unaffected_price_30d,offer_price_per_share,ltm_revenue_m,ltm_ebitda_m,ltm_ebit_m,ltm_fcf_m,ltm_opex_m,pre_deal_3yr_rev_cagr,wacc_at_announcement,sector_median_ev_ebitda,sector_median_ev_rev,goodwill_impaired,impairment_amount_m,alpha_3yr_pct
+MSFT_NOKIA_2013,Microsoft,MSFT,Nokia Devices,Technology,XLK,2013-09-03,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,0,36.96
+MSFT_LINKEDIN_2016,Microsoft,MSFT,LinkedIn,Technology,XLK,2016-06-13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,0,95.32
+TDOC_LIVONGO_2020,Teladoc,TDOC,Livongo,Healthcare,XLV,2020-08-05,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,0,-117.13
+CRM_MULESOFT_2018,Salesforce,CRM,MuleSoft,Technology,XLK,2018-03-20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,False,0,-27.57
